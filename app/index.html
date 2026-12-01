@@ -12,10 +12,10 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://api.discogs.com https://*.supabase.co wss://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://api.discogs.com https://musicbrainz.org https://*.supabase.co wss://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Groove Vault</title>
-  <script src="theme.js?v=1.2.0-beta.18"></script>
-  <link rel="stylesheet" href="app.css?v=1.2.0-beta.18">
+  <script src="theme.js?v=2.0.0"></script>
+  <link rel="stylesheet" href="app.css?v=2.0.0">
 </head>
 <body>
   <div class="titlebar"><span>Groove Vault</span></div>
@@ -24,7 +24,7 @@
     <div class="brand">
       <div class="brand-disc"></div>
       <div>
-        <div class="brand-name">Groove Vault <span class="beta-pill" title="Version bêta : merci de signaler les bugs !">Bêta</span></div>
+        <div class="brand-name">Groove Vault</div>
         <div class="brand-sub">Vinyles &amp; CD</div>
       </div>
     </div>
@@ -53,6 +53,10 @@
       <button class="nav-btn" data-view="reviews">
         <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></svg>
         <span>Critiques</span>
+      </button>
+      <button class="nav-btn" data-view="releases">
+        <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+        <span>Sorties</span><em id="nav-releases" class="badge hidden">0</em>
       </button>
       <button class="nav-btn" data-view="profile">
         <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.6c2.3.2 4 1.8 4.5 5.4"/></svg>
@@ -267,6 +271,11 @@
       <div id="reviews-root"></div>
     </section>
 
+    <!-- SORTIES D'ALBUMS (MusicBrainz) -->
+    <section class="view" id="view-releases">
+      <div id="releases-root"></div>
+    </section>
+
     <!-- PAGE D'UN ALBUM -->
     <section class="view" id="view-album">
       <div id="album-root"></div>
@@ -371,7 +380,7 @@
 
   <div class="detail hidden" id="detail"></div>
   <div class="toasts" id="toasts"></div>
-  <script src="vault.js?v=1.2.0-beta.18"></script>
-  <script src="app.js?v=1.2.0-beta.18"></script>
+  <script src="vault.js?v=2.0.0"></script>
+  <script src="app.js?v=2.0.0"></script>
 </body>
 </html>
