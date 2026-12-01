@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Groove Vault · Ta collection de vinyles et de CD</title>
-  <meta name="description" content="Application gratuite pour Windows, iPhone et Android : recense ta collection de vinyles et de CD, avec platine animée, cote réelle Discogs, indice de rareté, wishlist et collections de tes amis.">
+  <meta name="description" content="Groove Vault, une appli gratuite pour Windows, iPhone et Android : range tes vinyles et tes CD, vois leur cote Discogs et leur rareté, partage ta collection avec tes amis, note tes concerts et suis les nouvelles sorties.">
   <link rel="icon" href="img/icon.png">
   <meta property="og:title" content="Groove Vault">
-  <meta property="og:description" content="Ta collection de vinyles et de CD, avec sa vraie cote et sa rareté.">
+  <meta property="og:description" content="Tes vinyles et tes CD, avec leur cote, leur rareté et tes amis.">
   <meta property="og:image" content="img/collection.jpg">
   <style>
     :root {
@@ -129,6 +129,10 @@
 
     footer { padding: 40px 0 60px; color: var(--dim); font-size: 14px; border-top: 1px solid var(--line); margin-top: 40px; }
     footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    footer .legal-nav { flex-basis: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 26px; padding-bottom: 18px; margin-bottom: 4px; border-bottom: 1px solid var(--line); font-size: 15px; }
+    footer .legal-nav a { color: var(--muted); text-decoration: none; }
+    footer .legal-nav a:hover { color: var(--accent); text-decoration: underline; }
+    @media (max-width: 600px) { footer .legal-nav { gap: 6px 16px; font-size: 14px; } }
 
     @media (max-width: 900px) {
       .hero, .install, .shots { grid-template-columns: 1fr; }
@@ -155,8 +159,8 @@
   <header class="wrap hero">
     <div>
       <span class="eyebrow">Gratuit · Windows, iPhone et Android</span>
-      <h1>Tes vinyles et tes CD,<br><em>comme elle le mérite.</em></h1>
-      <p class="lead">Recense tes disques, regarde-les tourner sur une vraie platine, découvre leur cote réelle et leur rareté, et compare ta discothèque avec celles de tes amis.</p>
+      <h1>Tes vinyles et tes CD,<br><em>enfin bien rangés.</em></h1>
+      <p class="lead">Ajoute tes disques en quelques secondes, regarde-les tourner sur une platine animée, vois ce qu'ils valent et à quel point ils sont rares. Tes amis peuvent feuilleter ta collection, et toi la leur.</p>
       <div class="cta">
         <a class="btn primary big dl-link" href="#installer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
@@ -176,21 +180,24 @@
 
   <section id="fonctionnalites">
     <div class="wrap">
-      <h2>Tout ce qu'un collectionneur attend</h2>
-      <p class="section-lead">Les données viennent de Discogs, la plus grande base de disques au monde (plus de 18 millions de références).</p>
+      <h2>Ce que fait l'appli</h2>
+      <p class="section-lead">Les infos sur les disques viennent de Discogs, la grande base collaborative où les collectionneurs recensent leurs pressages.</p>
       <div class="features">
-        <div class="feature"><div class="ico">💿</div><h3>Platine animée</h3><p>Chaque disque se pose sur une platine : le bras se place, le plateau accélère à 33⅓ ou 45 tours, avec les craquements du vinyle.</p></div>
-        <div class="feature"><div class="ico">💶</div><h3>Cote réelle</h3><p>Prix plancher du marché, prix conseillés selon l'état (M, NM, VG+…) et plus-value par rapport à ton prix d'achat.</p></div>
-        <div class="feature"><div class="ico">✨</div><h3>Indice de rareté</h3><p>Un score sur 100 calculé à partir du tirage, de la demande et de l'offre, de « Commun » à « Légendaire ».</p></div>
-        <div class="feature"><div class="ico">🎨</div><h3>Vinyles colorés</h3><p>Translucides, marbrés, éclaboussés : les éditions colorées sont détectées et dessinées dans leur vraie couleur.</p></div>
-        <div class="feature"><div class="ico">👥</div><h3>Profil et amis</h3><p>Crée ton profil avec ta photo, ajoute tes amis et parcours leur collection, avec les disques que vous avez en commun.</p></div>
-        <div class="feature"><div class="ico">📀</div><h3>Les CD aussi</h3><p>Tes CD ont leur boîtier cristal, leur reflet irisé et leur propre lecteur animé, avec cote et rareté comme les vinyles.</p></div>
-        <div class="feature"><div class="ico">⭐</div><h3>Critiques d'albums</h3><p>Note tes albums de ½ à 5 étoiles, écris ton avis, marque tes coups de cœur et découvre les critiques de tes amis et de la communauté.</p></div>
-        <div class="feature"><div class="ico">📥</div><h3>Import Discogs</h3><p>Ta collection est déjà sur Discogs ? Importe-la en un clic : états, notes et cotes sont récupérés automatiquement.</p></div>
-        <div class="feature"><div class="ico">📰</div><h3>Fil d'actualité <span class="new">Nouveau</span></h3><p>Vois en direct les disques que tes amis ajoutent à leur collection, avec tous les détails, et leurs critiques.</p></div>
-        <div class="feature"><div class="ico">📊</div><h3>Statistiques</h3><p>Valeur totale, plus-value, disques les plus précieux et les plus rares, répartition par genre, décennie et support.</p></div>
-        <div class="feature"><div class="ico">💖</div><h3>Wishlist <span class="new">Nouveau</span></h3><p>Mets de côté les vinyles et CD qui te font envie, avec leur prix le plus bas. Tes amis la voient : fini les cadeaux ratés !</p></div>
-        <div class="feature"><div class="ico">🔗</div><h3>Tout Discogs <span class="new">Nouveau</span></h3><p>Cherche parmi les vinyles et CD de Discogs, ou colle simplement le lien d'un disque pour le retrouver à coup sûr.</p></div>
+        <div class="feature"><div class="ico">💿</div><h3>Platine animée</h3><p>Chaque disque se pose sur une platine. Le bras descend, le plateau monte à 33⅓ ou 45 tours, et on entend les craquements du vinyle.</p></div>
+        <div class="feature"><div class="ico">💶</div><h3>Cote selon l'état</h3><p>Prix le plus bas du marché, prix conseillé pour chaque état (M, NM, VG+…) et plus-value par rapport à ce que tu l'as payé.</p></div>
+        <div class="feature"><div class="ico">✨</div><h3>Indice de rareté</h3><p>Une note sur 100 qui tient compte du tirage, de la demande et de l'offre, de « Commun » à « Légendaire ».</p></div>
+        <div class="feature"><div class="ico">🎨</div><h3>Vinyles de couleur</h3><p>Translucides, marbrés, éclaboussés : l'appli repère les éditions colorées et les dessine dans leur vraie teinte.</p></div>
+        <div class="feature"><div class="ico">📀</div><h3>Vinyles et CD</h3><p>Les CD ont leur boîtier cristal, son reflet irisé et un lecteur animé. Cote et rareté marchent comme pour les vinyles.</p></div>
+        <div class="feature"><div class="ico">🔍</div><h3>Ajouter un disque</h3><p>Cherche-le sur Discogs, scanne son code-barres avec ton téléphone, colle le lien d'une fiche Discogs ou remplis-le à la main.</p></div>
+        <div class="feature"><div class="ico">📥</div><h3>Import Discogs</h3><p>Ta collection est déjà sur Discogs ? Importe-la d'un clic : les états, les notes et les cotes suivent.</p></div>
+        <div class="feature"><div class="ico">👥</div><h3>Amis et profil</h3><p>Choisis un pseudo et une photo, ajoute tes amis, parcours leurs étagères et repère les disques que vous avez en commun.</p></div>
+        <div class="feature"><div class="ico">📰</div><h3>Fil d'actualité</h3><p>Tu vois passer les disques que tes amis viennent d'ajouter, avec leurs critiques.</p></div>
+        <div class="feature"><div class="ico">⭐</div><h3>Critiques d'albums</h3><p>Note un album de ½ à 5 étoiles, écris ton avis, garde tes coups de cœur et lis ceux de tes amis.</p></div>
+        <div class="feature"><div class="ico">🎪</div><h3>Concerts et festivals <span class="new">Nouveau</span></h3><p>Garde la trace des concerts et festivals que tu as vus, et de ceux que tu veux voir. Les setlists viennent de setlist.fm.</p></div>
+        <div class="feature"><div class="ico">🆕</div><h3>Sorties <span class="new">Nouveau</span></h3><p>L'onglet Sorties liste les albums à venir et les sorties récentes dans tes styles, grâce à MusicBrainz. Suis des artistes et l'appli te prévient quand ils sortent quelque chose.</p></div>
+        <div class="feature"><div class="ico">💖</div><h3>Wishlist</h3><p>Mets de côté les disques que tu veux, avec leur prix le plus bas. Tes amis la voient, ce qui évite les cadeaux à côté de la plaque.</p></div>
+        <div class="feature"><div class="ico">📊</div><h3>Statistiques</h3><p>Valeur totale, plus-value, disques les plus chers et les plus rares, répartition par genre, par décennie et par support.</p></div>
+        <div class="feature"><div class="ico">☀️</div><h3>Jour, nuit, et partout</h3><p>Un mode jour et un mode nuit. Avec un compte, ta collection se synchronise entre ton PC et ton téléphone.</p></div>
       </div>
     </div>
   </section>
@@ -198,10 +205,10 @@
   <section>
     <div class="wrap">
       <h2>Aperçu</h2>
-      <p class="section-lead">Une interface sombre et chaleureuse, pensée comme un salon d'écoute.</p>
+      <p class="section-lead">Des tons chauds et sombres, comme un coin d'écoute le soir.</p>
       <div class="shots">
-        <figure><img src="img/detail.jpg" alt="Fiche d'un disque sur la platine animée" loading="lazy"><figcaption>La fiche d'un disque : platine, rareté et cote</figcaption></figure>
-        <figure><img src="img/collection.jpg" alt="Grille de la collection" loading="lazy"><figcaption>Ta collection, pochette par pochette</figcaption></figure>
+        <figure><img src="img/detail.jpg" alt="Fiche d'un disque sur la platine animée" loading="lazy"><figcaption>Fiche d'un disque : la platine, la rareté, la cote</figcaption></figure>
+        <figure><img src="img/collection.jpg" alt="Grille de la collection" loading="lazy"><figcaption>Ta collection, pochette après pochette</figcaption></figure>
         <figure><img src="img/profile.jpg" alt="Profil et amis" loading="lazy"><figcaption>Ton profil et tes amis</figcaption></figure>
       </div>
     </div>
@@ -210,13 +217,13 @@
   <section id="installer">
     <div class="wrap install">
       <div>
-        <h2>Installer en 2 minutes</h2>
-        <p class="section-lead">Aucune configuration technique : télécharge, installe, crée ton profil.</p>
+        <h2>Installer sur Windows</h2>
+        <p class="section-lead">Quelques minutes suffisent : tu télécharges, tu installes, tu crées ton profil.</p>
         <ol class="steps">
-          <li><b>Télécharge l'installateur</b><span>Le fichier « Groove-Vault-Setup.exe » (environ 115 Mo).</span></li>
-          <li><b>Lance-le</b><span>Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires » puis « Exécuter quand même ».</span></li>
-          <li><b>Crée ton profil</b><span>Onglet « Profil &amp; amis » : choisis un pseudo et une photo, puis ajoute tes amis.</span></li>
-          <li><b>Ajoute tes disques</b><span>Colle ton jeton Discogs gratuit dans « Réglages » pour retrouver tes disques et leur cote en un clic.</span></li>
+          <li><b>Télécharge l'installateur</b><span>C'est le fichier « Groove-Vault-Setup.exe ».</span></li>
+          <li><b>Lance-le</b><span>Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires », puis sur « Exécuter quand même ».</span></li>
+          <li><b>Crée ton profil</b><span>Dans l'onglet « Profil &amp; amis », choisis un pseudo et une photo, puis ajoute tes amis.</span></li>
+          <li><b>Ajoute tes disques</b><span>Colle ton jeton Discogs (gratuit) dans « Réglages ». Ensuite tu cherches un disque, et sa fiche et sa cote arrivent toutes seules.</span></li>
         </ol>
       </div>
       <div class="dl-card">
@@ -227,7 +234,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
           Télécharger
         </a>
-        <div class="smartscreen">L'application n'est pas signée par un certificat payant, c'est pourquoi Windows SmartScreen affiche un avertissement au premier lancement. Elle ne contient aucune publicité ni aucun pisteur.</div>
+        <div class="smartscreen">Je n'ai pas payé de certificat de signature, alors Windows SmartScreen affiche un avertissement au premier lancement. L'application n'a ni publicité ni pisteur.</div>
       </div>
     </div>
   </section>
@@ -236,12 +243,12 @@
     <div class="wrap install">
       <div>
         <h2>Sur ton téléphone</h2>
-        <p class="section-lead">Groove Vault existe aussi en appli pour iPhone et Android. Rien à télécharger depuis un store : elle s'installe depuis ce site et se met à jour toute seule.</p>
+        <p class="section-lead">Groove Vault existe aussi sur iPhone et Android. Pas de store : tu l'installes depuis ce site, et elle se met à jour toute seule.</p>
         <ol class="steps">
-          <li><b>Ouvre l'appli sur ton téléphone</b><span>Scanne le QR code, ou touche « Ouvrir l'appli mobile » depuis ton téléphone.</span></li>
-          <li><b>Sur iPhone : Partager, puis « Sur l'écran d'accueil »</b><span>Dans Safari, touche le bouton Partager (en bas, ou dans le menu ⋯), puis « Sur l'écran d'accueil » et « Ajouter ».</span></li>
-          <li><b>Sur Android : « Installer »</b><span>Touche le bouton « Installer » de l'appli, ou « Installer l'application » dans le menu de Chrome.</span></li>
-          <li><b>Connecte-toi</b><span>Avec le même profil que sur ton PC : ta collection, ta wishlist, tes amis et tes critiques te suivent.</span></li>
+          <li><b>Ouvre l'appli sur ton téléphone</b><span>Scanne le QR code, ou touche « Ouvrir l'appli mobile » si tu es déjà sur ton téléphone.</span></li>
+          <li><b>Sur iPhone : Partager, puis « Sur l'écran d'accueil »</b><span>Dans Safari, touche Partager (en bas, ou dans le menu ⋯), puis « Sur l'écran d'accueil » et « Ajouter ».</span></li>
+          <li><b>Sur Android : « Installer »</b><span>Touche « Installer » dans l'appli, ou « Installer l'application » dans le menu de Chrome.</span></li>
+          <li><b>Connecte-toi</b><span>Avec le même compte que sur ton PC, tu retrouves ta collection, ta wishlist, tes amis et tes critiques. Sur téléphone, tu peux aussi scanner le code-barres d'un disque pour l'ajouter.</span></li>
         </ol>
       </div>
       <div class="dl-card m-card">
@@ -252,7 +259,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg>
           Ouvrir l'appli mobile
         </a>
-        <div class="smartscreen">Sur iPhone, l'installation passe obligatoirement par le bouton Partager de Safari : Apple ne permet pas aux sites de s'installer d'un seul clic.</div>
+        <div class="smartscreen">Sur iPhone, il faut passer par le bouton Partager de Safari : Apple n'autorise pas les sites à s'installer d'un seul clic.</div>
       </div>
     </div>
   </section>
@@ -260,18 +267,19 @@
   <section id="faq">
     <div class="wrap">
       <h2>Questions fréquentes</h2>
-      <details><summary>C'est vraiment gratuit ?</summary><p>Oui, entièrement. Les données de cote viennent de l'API publique de Discogs.</p></details>
-      <details><summary>Où sont stockées mes données ?</summary><p>Ta collection est enregistrée sur ton PC. Si tu crées un profil, elle est aussi synchronisée en ligne pour que tes amis puissent la voir et que tu puisses la retrouver sur un autre ordinateur. Tes prix d'achat et tes notes restent privés.</p></details>
-      <details><summary>Qu'est-ce que le jeton Discogs ?</summary><p>Une clé gratuite qui permet à l'application d'interroger Discogs en ton nom. Crée un compte sur discogs.com, puis va dans Paramètres → Développeurs → « Générer un nouveau jeton », et colle-le dans les Réglages de Groove Vault.</p></details>
-      <details><summary>Comment est calculée la rareté ?</summary><p>Le score combine le nombre de membres qui possèdent le pressage (35 %), le rapport entre ceux qui le recherchent et ceux qui l'ont (25 %), le nombre d'exemplaires en vente (20 %) et le prix plancher (20 %).</p></details>
-      <details><summary>Et sur iPhone ou Android ?</summary><p>Oui : ouvre l'<a href="app/">appli mobile</a> depuis ton téléphone et ajoute-la à ton écran d'accueil (voir « Sur ton téléphone » plus haut). Elle a son icône, s'ouvre en plein écran et se met à jour toute seule.</p></details>
-      <details><summary>Et sur Mac ou Linux ?</summary><p>Il n'y a pas d'installateur, mais l'<a href="app/">appli mobile</a> fonctionne aussi dans le navigateur d'un ordinateur.</p></details>
+      <details><summary>C'est vraiment gratuit ?</summary><p>Oui, c'est gratuit et sans publicité. Les cotes viennent de l'API publique de Discogs.</p></details>
+      <details><summary>Où sont stockées mes données ?</summary><p>Ta collection reste sur ton appareil. Si tu crées un compte, elle est aussi synchronisée en ligne : tes amis peuvent la voir, et tu la retrouves sur ton PC comme sur ton téléphone. Tes prix d'achat et tes notes restent privés.</p></details>
+      <details><summary>Qu'est-ce que le jeton Discogs ?</summary><p>C'est une clé gratuite qui autorise l'application à interroger Discogs de ta part. Crée un compte sur discogs.com, ouvre Paramètres, puis Développeurs, clique sur « Générer un nouveau jeton » et colle-le dans les Réglages de Groove Vault.</p></details>
+      <details><summary>Comment est calculée la rareté ?</summary><p>Quatre éléments entrent dans le score : le nombre de membres Discogs qui possèdent le pressage (35 %), le rapport entre ceux qui le cherchent et ceux qui l'ont (25 %), le nombre d'exemplaires en vente (20 %) et le prix le plus bas (20 %).</p></details>
+      <details><summary>Et sur iPhone ou Android ?</summary><p>Oui. Ouvre l'<a href="app/">appli mobile</a> sur ton téléphone et ajoute-la à ton écran d'accueil (voir « Sur ton téléphone » plus haut). Elle a son icône, s'ouvre en plein écran et se met à jour toute seule.</p></details>
+      <details><summary>Et sur Mac ou Linux ?</summary><p>Pas d'installateur pour l'instant. En revanche, l'<a href="app/">appli mobile</a> marche aussi dans le navigateur d'un ordinateur.</p></details>
     </div>
   </section>
 
   <footer>
     <div class="wrap">
-      <span>© <span id="year"></span> Raphaël Harvent · Groove Vault · Tous droits réservés · <a href="mentions-legales.html">Mentions légales</a></span>
+      <nav class="legal-nav" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="cgu.html">CGU</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">CGV</a></nav>
+      <span>© <span id="year"></span> Raphaël Harvent · Groove Vault · Tous droits réservés</span>
       <span>Données de disques fournies par Discogs. Groove Vault n'est pas affilié à Discogs.</span>
     </div>
   </footer>

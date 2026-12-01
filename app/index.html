@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://api.discogs.com https://musicbrainz.org https://*.supabase.co wss://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Groove Vault</title>
-  <script src="theme.js?v=2.0.0"></script>
-  <link rel="stylesheet" href="app.css?v=2.0.0">
+  <script src="theme.js?v=2.0.1"></script>
+  <link rel="stylesheet" href="app.css?v=2.0.1">
 </head>
 <body>
   <div class="titlebar"><span>Groove Vault</span></div>
@@ -92,6 +92,7 @@
       <div class="side-amount" id="side-total">0 €</div>
       <div class="side-meta" id="side-meta">Aucun disque</div>
     </div>
+    <nav class="legal-links side-legal" aria-label="Informations légales"><a href="#" data-legal="mentions-legales">Mentions légales</a><a href="#" data-legal="cgu">CGU</a><a href="#" data-legal="confidentialite">Confidentialité</a><a href="#" data-legal="cgv">CGV</a></nav>
   </aside>
 
   <main class="main">
@@ -360,8 +361,8 @@
             </button>
           </div>
           <div class="muted small" id="update-status"></div>
-          <p class="muted small legal-note">© 2026 Raphaël Harvent · Groove Vault · Tous droits réservés. Reproduction, copie ou redistribution interdites sans autorisation.
-            <a href="#" id="legal-link">Mentions légales</a></p>
+          <p class="muted small legal-note">© 2026 Raphaël Harvent · Groove Vault · Tous droits réservés. Reproduction, copie ou redistribution interdites sans autorisation.</p>
+          <nav class="legal-links settings-legal" aria-label="Informations légales"><a href="#" data-legal="mentions-legales">Mentions légales</a><a href="#" data-legal="cgu">CGU</a><a href="#" data-legal="confidentialite">Confidentialité</a><a href="#" data-legal="cgv">CGV</a></nav>
         </div>
         <div class="card-panel span2">
           <h3>Comment la rareté est calculée</h3>
@@ -380,7 +381,7 @@
 
   <div class="detail hidden" id="detail"></div>
   <div class="toasts" id="toasts"></div>
-  <script src="vault.js?v=2.0.0"></script>
-  <script src="app.js?v=2.0.0"></script>
+  <script src="vault.js?v=2.0.1"></script>
+  <script src="app.js?v=2.0.1"></script>
 </body>
 </html>
