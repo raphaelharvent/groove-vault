@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://api.discogs.com https://musicbrainz.org https://itunes.apple.com https://*.supabase.co wss://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Groove Vault</title>
-  <script src="theme.js?v=2.0.4"></script>
-  <link rel="stylesheet" href="app.css?v=2.0.4">
+  <script src="theme.js?v=2.0.5"></script>
+  <link rel="stylesheet" href="app.css?v=2.0.5">
 </head>
 <body>
   <div class="titlebar"><span>Groove Vault</span></div>
@@ -101,7 +101,7 @@
 
   <main class="main">
     <!-- ACCUEIL (lobby de lancement) -->
-    <section class="view active hm-enter" id="view-home">
+    <section class="view active" id="view-home">
       <div class="home-root" id="home-root"></div>
     </section>
 
@@ -136,6 +136,10 @@
             <option value="value">Valeur ↓</option>
             <option value="rarity">Rareté ↓</option>
           </select>
+          <button class="btn ghost" id="open-roulette" title="Tirer au sort le disque à écouter aujourd'hui (parmi les disques affichés)">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v3M21 12h-3M12 21v-3M3 12h3"/></svg>
+            <span>Roulette</span>
+          </button>
           <button class="btn ghost" id="refresh-all" title="Mettre à jour la cote de tous les disques via Discogs">
             <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
             <span>Actualiser les cotes</span>
@@ -388,7 +392,7 @@
 
   <div class="detail hidden" id="detail"></div>
   <div class="toasts" id="toasts"></div>
-  <script src="vault.js?v=2.0.4"></script>
-  <script src="app.js?v=2.0.4"></script>
+  <script src="vault.js?v=2.0.5"></script>
+  <script src="app.js?v=2.0.5"></script>
 </body>
 </html>
