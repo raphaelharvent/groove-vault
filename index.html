@@ -113,12 +113,22 @@
     .dl-card img { width: 96px; margin-bottom: 10px; }
     .dl-card h3 { font: 700 26px var(--display); margin: 0 0 4px; }
     .dl-card p { color: var(--muted); margin: 0 0 24px; }
-    .mac-dl { margin-top: 14px; }
-    .mac-dl[hidden], .mac-help[hidden] { display: none; }
-    .mac-help { margin-top: 14px; text-align: left; font-size: 14px; color: var(--muted); }
-    .mac-help summary { cursor: pointer; color: var(--text); font-weight: 600; }
-    .mac-help ol { margin: 10px 0 0; padding-left: 20px; }
-    .mac-help li { margin: 4px 0; }
+    /* Version Mac */
+    .announce { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; padding: 7px 16px 7px 8px; border-radius: 999px; text-decoration: none; color: var(--text); font-size: 14.5px; font-weight: 600; background: rgba(240, 160, 75, .1); border: 1px solid rgba(240, 160, 75, .35); transition: background .2s, transform .15s; }
+    .announce:hover { background: rgba(240, 160, 75, .18); transform: translateY(-1px); }
+    .announce .tag { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; color: #1a0e05; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+    .announce .apple { width: 17px; height: 17px; }
+    .announce .arrow { color: var(--accent); }
+    .btn .apple { width: 21px; height: 21px; margin-top: -3px; }
+    nav a.link-mac { color: var(--text); font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
+    nav a.link-mac .apple { width: 16px; height: 16px; margin-top: -2px; }
+    nav a.link-mac sup { font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; padding: 2px 6px; border-radius: 6px; color: #1a0e05; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+    .mac-card { background: radial-gradient(120% 120% at 0% 0%, rgba(240, 160, 75, .22), transparent 60%), var(--panel); }
+    .mac-card .apple-big { width: 84px; height: 84px; margin: 4px auto 12px; display: block; color: var(--text); }
+    .mac-compat { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: -10px 0 22px; }
+    .mac-compat span { font-size: 13px; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+    .beta { font: 700 12px var(--body, sans-serif); letter-spacing: .08em; text-transform: uppercase; vertical-align: 8px; margin-left: 8px; padding: 3px 9px; border-radius: 7px; color: #1a0e05; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+    .is-phone .hero-mac, .is-phone .announce { display: none; }
     .smartscreen { margin-top: 22px; padding: 14px 16px; border-radius: 12px; background: rgba(240, 160, 75, .07); border: 1px solid rgba(240, 160, 75, .22); color: #f3d2ad; font-size: 14px; text-align: left; }
 
     .m-card .qr { width: 168px; height: 168px; margin: 0 auto 14px; padding: 10px; border-radius: 16px; background: #f1e8dc; box-shadow: 0 16px 34px rgba(0, 0, 0, .45); }
@@ -156,6 +166,7 @@
       <a class="logo" href="#"><img src="img/icon.png" alt="">Groove Vault</a>
       <a class="link" href="#fonctionnalites">Fonctionnalités</a>
       <a class="link" href="#installer">Installer</a>
+      <a class="link link-mac" href="#mac"><svg class="apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.3 0 2.2-1.3 3-2.5 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.4-.9-2.4-3.6zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>Mac<sup>Nouveau</sup></a>
       <a class="link tab-mobile" href="#mobile">📱 Appli mobile</a>
       <a class="link" href="#faq">FAQ</a>
       <a class="btn primary dl-link" href="#installer">Télécharger</a>
@@ -164,17 +175,22 @@
 
   <header class="wrap hero">
     <div>
-      <span class="eyebrow">Gratuit · Windows, iPhone et Android</span>
+      <a class="announce" href="#mac"><span class="tag">Nouveau</span><svg class="apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.3 0 2.2-1.3 3-2.5 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.4-.9-2.4-3.6zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>Groove Vault arrive sur Mac<span class="arrow">→</span></a><br>
+      <span class="eyebrow">Gratuit · Windows, Mac, iPhone et Android</span>
       <h1>Tes vinyles et tes CD,<br><em>enfin bien rangés.</em></h1>
       <p class="lead">Ajoute tes disques en quelques secondes, regarde-les tourner sur une platine animée, vois ce qu'ils valent et à quel point ils sont rares. Tes amis peuvent feuilleter ta collection, et toi la leur.</p>
       <div class="cta">
-        <a class="btn primary big dl-link" href="#installer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
-          Télécharger pour Windows
+        <a class="btn primary big dl-link hero-win" href="#installer">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+          Windows
+        </a>
+        <a class="btn ghost big mac-link hero-mac" href="#mac">
+          <svg class="apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.3 0 2.2-1.3 3-2.5 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.4-.9-2.4-3.6zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+          Mac
         </a>
         <a class="btn ghost big" href="#mobile">📱 Mobile</a>
       </div>
-      <div class="meta" id="release-meta">Installateur Windows 64 bits</div>
+      <div class="meta" id="release-meta">Windows 10 / 11 · macOS 12 ou plus récent</div>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="record"></div>
@@ -203,7 +219,7 @@
         <div class="feature"><div class="ico">🆕</div><h3>Sorties <span class="new">Nouveau</span></h3><p>L'onglet Sorties liste les albums à venir et les sorties récentes dans tes styles, grâce à MusicBrainz. Suis des artistes et l'appli te prévient quand ils sortent quelque chose.</p></div>
         <div class="feature"><div class="ico">💖</div><h3>Wishlist</h3><p>Mets de côté les disques que tu veux, avec leur prix le plus bas. Tes amis la voient, ce qui évite les cadeaux à côté de la plaque.</p></div>
         <div class="feature"><div class="ico">📊</div><h3>Statistiques</h3><p>Valeur totale, plus-value, disques les plus chers et les plus rares, répartition par genre, par décennie et par support.</p></div>
-        <div class="feature"><div class="ico">☀️</div><h3>Jour, nuit, et partout</h3><p>Un mode jour et un mode nuit. Avec un compte, ta collection se synchronise entre ton PC et ton téléphone.</p></div>
+        <div class="feature"><div class="ico">☀️</div><h3>Jour, nuit, et partout</h3><p>Un mode jour et un mode nuit. Avec un compte, ta collection se synchronise entre ton PC, ton Mac et ton téléphone.</p></div>
       </div>
     </div>
   </section>
@@ -240,20 +256,33 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
           Télécharger
         </a>
-        <a class="btn ghost mac-dl" id="mac-dl" href="#installer" hidden>
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.3 0 2.2-1.3 3-2.5 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.4-.9-2.4-3.6zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
-          Télécharger pour Mac (bêta)
-        </a>
-        <details class="mac-help" id="mac-help" hidden>
-          <summary>Installer sur Mac</summary>
-          <ol>
-            <li>Ouvre « Groove-Vault-Mac.dmg » et glisse Groove Vault dans le dossier Applications.</li>
-            <li>Lance Groove Vault. macOS affiche qu'il ne peut pas vérifier le développeur : clique sur « Terminé ».</li>
-            <li>Va dans Réglages Système, puis Confidentialité et sécurité. En bas, clique sur « Ouvrir quand même » et confirme.</li>
-            <li>Les fois suivantes, l'appli s'ouvre normalement. Pour une nouvelle version, l'appli te prévient et tu refais l'étape 1.</li>
-          </ol>
-        </details>
         <div class="smartscreen">Je n'ai pas payé de certificat de signature, alors Windows SmartScreen affiche un avertissement au premier lancement. L'application n'a ni publicité ni pisteur.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mac">
+    <div class="wrap install">
+      <div>
+        <h2>Installer sur Mac<span class="beta">Bêta</span></h2>
+        <p class="section-lead">Toute l'appli de bureau, maintenant sur Mac : la platine, la cote, la rareté, tes amis. Ta collection se synchronise avec ton PC et ton téléphone.</p>
+        <ol class="steps">
+          <li><b>Télécharge le fichier</b><span>C'est « Groove-Vault-Mac.dmg ». Il marche sur les Mac Intel comme sur les Mac Apple Silicon (M1, M2, M3, M4…).</span></li>
+          <li><b>Glisse Groove Vault dans Applications</b><span>Ouvre le .dmg, puis fais glisser l'icône de Groove Vault sur le dossier Applications.</span></li>
+          <li><b>Autorise-le une seule fois</b><span>Au premier lancement, macOS dit qu'il ne peut pas vérifier le développeur : clique sur « Terminé ». Va dans Réglages Système, puis Confidentialité et sécurité, et clique sur « Ouvrir quand même » tout en bas.</span></li>
+          <li><b>Connecte-toi</b><span>Avec le même compte que sur ton PC ou ton téléphone, tu retrouves toute ta collection.</span></li>
+        </ol>
+      </div>
+      <div class="dl-card mac-card">
+        <svg class="apple-big" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.3 0 2.2-1.3 3-2.5 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.4-.9-2.4-3.6zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+        <h3>Groove Vault pour Mac</h3>
+        <p id="mac-version">Version bêta</p>
+        <div class="mac-compat"><span>macOS 12 ou plus récent</span><span>Intel</span><span>Apple Silicon</span></div>
+        <a class="btn primary big mac-link mac-dl" href="https://github.com/raphaelharvent/groove-vault/releases/latest/download/Groove-Vault-Mac.dmg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
+          Télécharger pour Mac
+        </a>
+        <div class="smartscreen">Sans certificat Apple payant, macOS demande ton accord au premier lancement (étape 3). Pour une nouvelle version, l'appli te prévient et tu retélécharges le fichier.</div>
       </div>
     </div>
   </section>
@@ -291,7 +320,8 @@
       <details><summary>Qu'est-ce que le jeton Discogs ?</summary><p>C'est une clé gratuite qui autorise l'application à interroger Discogs de ta part. Crée un compte sur discogs.com, ouvre Paramètres, puis Développeurs, clique sur « Générer un nouveau jeton » et colle-le dans les Réglages de Groove Vault.</p></details>
       <details><summary>Comment est calculée la rareté ?</summary><p>Quatre éléments entrent dans le score : le nombre de membres Discogs qui possèdent le pressage (35 %), le rapport entre ceux qui le cherchent et ceux qui l'ont (25 %), le nombre d'exemplaires en vente (20 %) et le prix le plus bas (20 %).</p></details>
       <details><summary>Et sur iPhone ou Android ?</summary><p>Oui. Ouvre l'<a href="app/">appli mobile</a> sur ton téléphone et ajoute-la à ton écran d'accueil (voir « Sur ton téléphone » plus haut). Elle a son icône, s'ouvre en plein écran et se met à jour toute seule.</p></details>
-      <details><summary>Et sur Mac ou Linux ?</summary><p>Pas d'installateur pour l'instant. En revanche, l'<a href="app/">appli mobile</a> marche aussi dans le navigateur d'un ordinateur.</p></details>
+      <details><summary>Ça marche sur Mac ?</summary><p>Oui, c'est tout nouveau (version bêta). Elle tourne sur macOS 12 Monterey ou plus récent, sur les Mac Intel comme sur les Mac Apple Silicon. Voir « <a href="#mac">Installer sur Mac</a> » plus haut.</p></details>
+      <details><summary>Et sur Linux ?</summary><p>Pas d'installateur pour l'instant. En revanche, l'<a href="app/">appli mobile</a> marche aussi dans le navigateur d'un ordinateur.</p></details>
     </div>
   </section>
 
@@ -313,6 +343,18 @@
 
     // Visite depuis un téléphone : on propose l'appli mobile plutôt que l'installateur Windows
     const phone = /iPhone|iPod|Android/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    // Visite depuis un Mac (pas un iPad) : le bouton principal devient « Mac »
+    const mac = !phone && (/Macintosh|Mac OS X/i.test(navigator.userAgent) || navigator.platform === 'MacIntel');
+    if (mac) {
+      const win = document.querySelector('.hero-win'), macBtn = document.querySelector('.hero-mac');
+      win.classList.replace('primary', 'ghost');
+      macBtn.classList.replace('ghost', 'primary');
+      win.parentNode.insertBefore(macBtn, win);
+      const navBtn = document.querySelector('nav .dl-link');
+      navBtn.classList.replace('dl-link', 'mac-link');
+      navBtn.textContent = 'Télécharger pour Mac';
+      navBtn.href = '#mac';
+    }
     if (phone) {
       document.documentElement.classList.add('is-phone');
       const ios = !/Android/i.test(navigator.userAgent);
@@ -334,16 +376,20 @@
           const date = new Date(rel.published_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
           // 1.2.0-beta.1 -> 1.2.0 bêta 1
           const version = rel.tag_name.replace(/^v/, '').replace(/-beta\.?(\d*)$/, (_, n) => ' bêta' + (n ? ' ' + n : ''));
-          document.getElementById('release-meta').textContent = `Version ${version} · ${date}${size}`;
+          document.getElementById('release-meta').textContent = `Version ${version} · ${date} · Windows et Mac`;
           document.getElementById('dl-version').textContent = `Version ${version} · Windows 10 / 11 · 64 bits${size}`;
-          // Le bouton Mac n'apparaît que si la dernière version contient le .dmg
-          const mac = (rel.assets || []).find(a => a.name === MAC_FILE);
-          if (mac && !phone) {
-            const link = document.getElementById('mac-dl');
-            link.href = `https://github.com/${REPO}/releases/latest/download/${MAC_FILE}`;
-            link.hidden = false;
-            document.getElementById('mac-help').hidden = false;
-          }
+        })
+        .catch(() => {});
+      // Version Mac : la release la plus récente qui contient le .dmg (une version peut sortir d'abord sur Windows)
+      fetch(`https://api.github.com/repos/${REPO}/releases?per_page=15`)
+        .then(r => r.ok ? r.json() : null)
+        .then(list => {
+          const rel = (list || []).find(x => !x.draft && (x.assets || []).some(a => a.name === MAC_FILE));
+          if (!rel) return;
+          const asset = rel.assets.find(a => a.name === MAC_FILE);
+          const version = rel.tag_name.replace(/^v/, '').replace(/-beta\.?(\d*)$/, (_, n) => ' bêta' + (n ? ' ' + n : ''));
+          document.getElementById('mac-version').textContent = `Version ${version} · ${Math.round(asset.size / 1048576)} Mo`;
+          document.querySelectorAll('.mac-dl, nav .mac-link').forEach(a => { a.href = asset.browser_download_url; });
         })
         .catch(() => {});
     }
