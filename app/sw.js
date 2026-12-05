@@ -3,7 +3,7 @@
    Fichiers de l'appli (app.js, app.css... ) : copie en cache servie tout de suite, et rafraîchie en arrière-plan
    pour le lancement suivant. Un changement de version change l'adresse (?v=) : la nouvelle version vient du réseau.
    Seuls les fichiers de l'appli sont mis en cache : jamais les appels à Discogs ou à Supabase. */
-const VERSION = '2.0.8';
+const VERSION = '2.0.9';
 const CACHE = 'gv-app-' + VERSION;
 const SHELL = ['./', 'index.html', 'app.css', 'theme.js', 'vault.js', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 const PAGE_TIMEOUT = 2500;
