@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://api.discogs.com https://musicbrainz.org https://itunes.apple.com https://*.supabase.co wss://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Groove Vault</title>
-  <script src="theme.js?v=2.0.15"></script>
-  <link rel="stylesheet" href="app.css?v=2.0.15">
+  <script src="theme.js?v=2.0.16"></script>
+  <link rel="stylesheet" href="app.css?v=2.0.16">
 </head>
 <body>
   <div class="titlebar"><span>Groove Vault</span></div>
@@ -183,9 +183,14 @@
             <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
             <span>Actualiser les prix</span>
           </button>
+          <button class="btn ghost" id="wl-share-btn" title="Un lien pour montrer ta wishlist à ceux qui n'ont pas l'appli (Noël, anniversaire…)">
+            <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.3M8.3 13.2l7.4 4.3"/></svg>
+            <span>Partager</span>
+          </button>
           <button class="btn primary" data-goto="add">+ Ajouter</button>
         </div>
       </header>
+      <div class="card-panel wl-share hidden" id="wl-share"></div>
       <div class="grid wl-grid" id="wl-grid"></div>
       <div class="empty hidden" id="wl-empty">
         <div class="empty-disc wl-empty-heart"></div>
@@ -361,6 +366,23 @@
             <button class="btn ghost" id="import">Importer…</button>
           </div>
         </div>
+        <div class="card-panel span2" id="wp-card">
+          <h3>Fond d'écran</h3>
+          <div class="wp-row">
+            <div class="wp-preview empty" id="wp-preview"></div>
+            <div class="wp-side">
+              <p class="muted">Une image à toi derrière l'appli. Elle reste sur cet appareil : choisis-en une autre sur ton téléphone ou ton autre ordinateur.</p>
+              <div class="row">
+                <button class="btn ghost" id="wp-pick"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg> Choisir une image</button>
+                <button class="btn ghost hidden" id="wp-clear">Retirer</button>
+              </div>
+              <div class="wp-controls" id="wp-controls">
+                <label class="slider">Assombrir <input type="range" id="wp-dim" min="0" max="0.95" step="0.05"></label>
+                <label class="slider">Flou <input type="range" id="wp-blur" min="0" max="30" step="1"></label>
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="card-panel span2">
           <h3>Mises à jour</h3>
           <p class="muted" id="app-version"></p>
@@ -392,7 +414,7 @@
 
   <div class="detail hidden" id="detail"></div>
   <div class="toasts" id="toasts"></div>
-  <script src="vault.js?v=2.0.15"></script>
-  <script src="app.js?v=2.0.15"></script>
+  <script src="vault.js?v=2.0.16"></script>
+  <script src="app.js?v=2.0.16"></script>
 </body>
 </html>
